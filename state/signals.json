@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:53:39.067869+00:00",
+ "updated": "2026-11-28T12:33:51.189438+00:00",
  "mode": "live",
  "signals": [
   {
@@ -403,10 +403,10 @@
     "leverage_x": 0.75,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1197,
+   "bars": 3,
+   "closed_at": "2026-11-28T04:15:00+00:00",
    "created_at": "2026-11-28T03:53:39.067869+00:00"
   },
   {
@@ -439,22 +439,22 @@
     "leverage_x": 0.82,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
+   "status": "TP1",
    "r": null,
-   "bars": 0,
+   "bars": 36,
    "closed_at": null,
    "created_at": "2026-11-28T03:53:39.067869+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 10,
-   "win_rate": 50.0,
-   "avg_r": -0.27,
-   "total_r": -2.7,
-   "profit_factor": 0.55
+   "n": 11,
+   "win_rate": 45.5,
+   "avg_r": -0.347,
+   "total_r": -3.82,
+   "profit_factor": 0.46
   },
-  "max_drawdown_r": 4.5,
+  "max_drawdown_r": 5.62,
   "equity_r": [
    -1.205,
    -0.439,
@@ -465,15 +465,16 @@
    -0.574,
    -0.294,
    -1.575,
-   -2.699
+   -2.699,
+   -3.818
   ],
   "by_side": {
    "short": {
-    "n": 10,
-    "win_rate": 50.0,
-    "avg_r": -0.27,
-    "total_r": -2.7,
-    "profit_factor": 0.55
+    "n": 11,
+    "win_rate": 45.5,
+    "avg_r": -0.347,
+    "total_r": -3.82,
+    "profit_factor": 0.46
    }
   },
   "by_setup": {
@@ -492,11 +493,11 @@
     "profit_factor": 0.06
    },
    "squeeze_expansion": {
-    "n": 4,
-    "win_rate": 75.0,
-    "avg_r": 0.399,
-    "total_r": 1.6,
-    "profit_factor": 2.39
+    "n": 5,
+    "win_rate": 60.0,
+    "avg_r": 0.096,
+    "total_r": 0.48,
+    "profit_factor": 1.21
    }
   },
   "by_symbol": {
@@ -536,11 +537,11 @@
     "profit_factor": 0.0
    },
    "PEPEUSDT": {
-    "n": 2,
-    "win_rate": 50.0,
-    "avg_r": -0.371,
-    "total_r": -0.74,
-    "profit_factor": 0.34
+    "n": 3,
+    "win_rate": 33.3,
+    "avg_r": -0.62,
+    "total_r": -1.86,
+    "profit_factor": 0.17
    },
    "XRPUSDT": {
     "n": 2,
