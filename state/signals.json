@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:52:12.331311+00:00",
+ "updated": "2026-12-07T00:47:45.125319+00:00",
  "mode": "live",
  "signals": [
   {
@@ -444,6 +444,45 @@
    "bars": 48,
    "closed_at": "2026-11-28T15:30:00+00:00",
    "created_at": "2026-11-28T03:53:39.067869+00:00"
+  },
+  {
+   "id": "LTCUSDT-level_sweep-short-202612070015",
+   "symbol": "LTCUSDT",
+   "setup": "level_sweep",
+   "side": "short",
+   "level_name": "PDH",
+   "ts": "2026-12-07T00:15:00+00:00",
+   "bar_close": "2026-12-07T00:30:00+00:00",
+   "entry": 34.81,
+   "sl": 35.18535464875709,
+   "tp1": 34.434645351242914,
+   "tp2": 32.98,
+   "rr1": 1.0,
+   "rr2": 4.88,
+   "tp1_basis": "1R",
+   "tp2_basis": "Tengah range",
+   "sl_pct": 1.078,
+   "atr": 0.27677324378545715,
+   "score": 97,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+10 volume sweep 2.8x",
+    "+8 candle trigger kuat",
+    "+8 RR TP2 4.9",
+    "+6 level = tepi range H1"
+   ],
+   "size": {
+    "qty": 26.6415,
+    "notional_usd": 927.39,
+    "leverage_x": 0.93,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-07T00:47:45.125319+00:00"
   }
  ],
  "stats": {
