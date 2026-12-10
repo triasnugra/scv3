@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:24:50.691759+00:00",
+ "updated": "2026-12-10T07:46:16.539389+00:00",
  "mode": "live",
  "signals": [
   {
@@ -519,6 +519,44 @@
    "bars": 33,
    "closed_at": "2026-12-08T06:30:00+00:00",
    "created_at": "2026-12-07T22:50:10.626695+00:00"
+  },
+  {
+   "id": "HBARUSDT-level_sweep-short-202612100715",
+   "symbol": "HBARUSDT",
+   "setup": "level_sweep",
+   "side": "short",
+   "level_name": "PDH",
+   "ts": "2026-12-10T07:15:00+00:00",
+   "bar_close": "2026-12-10T07:30:00+00:00",
+   "entry": 0.04906,
+   "sl": 0.049368046671205174,
+   "tp1": 0.04815,
+   "tp2": 0.04799597666439741,
+   "rr1": 2.95,
+   "rr2": 3.45,
+   "tp1_basis": "Tengah range",
+   "tp2_basis": "3.5R",
+   "sl_pct": 0.628,
+   "atr": 0.00024023335602586617,
+   "score": 69,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+8 RR TP2 3.5",
+    "+6 level = tepi range H1",
+    "-10 volume sepi"
+   ],
+   "size": {
+    "qty": 32462.6,
+    "notional_usd": 1592.62,
+    "leverage_x": 1.59,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-10T07:46:16.539389+00:00"
   }
  ],
  "stats": {
