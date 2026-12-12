@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:56:15.231019+00:00",
+ "updated": "2026-12-12T07:58:19.639040+00:00",
  "mode": "live",
  "signals": [
   {
@@ -557,6 +557,42 @@
    "bars": 13,
    "closed_at": "2026-12-10T10:45:00+00:00",
    "created_at": "2026-12-10T07:46:16.539389+00:00"
+  },
+  {
+   "id": "DOGEUSDT-level_sweep-short-202612120730",
+   "symbol": "DOGEUSDT",
+   "setup": "level_sweep",
+   "side": "short",
+   "level_name": "PDH",
+   "ts": "2026-12-12T07:30:00+00:00",
+   "bar_close": "2026-12-12T07:45:00+00:00",
+   "entry": 0.0477,
+   "sl": 0.04798057340875181,
+   "tp1": 0.04741942659124819,
+   "tp2": 0.04713885318249638,
+   "rr1": 1.0,
+   "rr2": 2.0,
+   "tp1_basis": "1R",
+   "tp2_basis": "2.0R",
+   "sl_pct": 0.588,
+   "atr": 0.0001528670437590362,
+   "score": 75,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+10 volume sweep 2.0x"
+   ],
+   "size": {
+    "qty": 35641.3,
+    "notional_usd": 1700.09,
+    "leverage_x": 1.7,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-12T07:58:19.639040+00:00"
   }
  ],
  "stats": {
