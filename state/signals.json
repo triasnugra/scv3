@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:41:48.956730+00:00",
+ "updated": "2026-12-13T10:17:51.481022+00:00",
  "mode": "live",
  "signals": [
   {
@@ -626,10 +626,10 @@
     "leverage_x": 0.97,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1546,
+   "bars": 8,
+   "closed_at": "2026-12-13T01:15:00+00:00",
    "created_at": "2026-12-12T23:41:48.956730+00:00"
   },
   {
@@ -663,10 +663,10 @@
     "leverage_x": 0.83,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1327,
+   "bars": 16,
+   "closed_at": "2026-12-13T03:15:00+00:00",
    "created_at": "2026-12-12T23:41:48.956730+00:00"
   },
   {
@@ -700,10 +700,10 @@
     "leverage_x": 0.84,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1337,
+   "bars": 14,
+   "closed_at": "2026-12-13T02:45:00+00:00",
    "created_at": "2026-12-12T23:41:48.956730+00:00"
   },
   {
@@ -737,10 +737,10 @@
     "leverage_x": 1.03,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1643,
+   "bars": 16,
+   "closed_at": "2026-12-13T03:15:00+00:00",
    "created_at": "2026-12-12T23:41:48.956730+00:00"
   },
   {
@@ -774,10 +774,10 @@
     "leverage_x": 0.93,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1483,
+   "bars": 13,
+   "closed_at": "2026-12-13T02:30:00+00:00",
    "created_at": "2026-12-12T23:41:48.956730+00:00"
   },
   {
@@ -810,22 +810,22 @@
     "leverage_x": 0.99,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1587,
+   "bars": 6,
+   "closed_at": "2026-12-13T00:45:00+00:00",
    "created_at": "2026-12-12T23:41:48.956730+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 16,
-   "win_rate": 50.0,
-   "avg_r": -0.145,
-   "total_r": -2.32,
-   "profit_factor": 0.76
+   "n": 22,
+   "win_rate": 36.4,
+   "avg_r": -0.419,
+   "total_r": -9.21,
+   "profit_factor": 0.44
   },
-  "max_drawdown_r": 6.16,
+  "max_drawdown_r": 11.02,
   "equity_r": [
    -1.205,
    -0.439,
@@ -842,15 +842,21 @@
    -4.361,
    -4.0,
    -1.05,
-   -2.322
+   -2.322,
+   -3.481,
+   -4.636,
+   -5.784,
+   -6.918,
+   -8.05,
+   -9.215
   ],
   "by_side": {
    "short": {
-    "n": 16,
-    "win_rate": 50.0,
-    "avg_r": -0.145,
-    "total_r": -2.32,
-    "profit_factor": 0.76
+    "n": 22,
+    "win_rate": 36.4,
+    "avg_r": -0.419,
+    "total_r": -9.21,
+    "profit_factor": 0.44
    }
   },
   "by_setup": {
@@ -862,41 +868,41 @@
     "profit_factor": 999.0
    },
    "level_sweep": {
-    "n": 8,
-    "win_rate": 25.0,
-    "avg_r": -0.503,
-    "total_r": -4.03,
-    "profit_factor": 0.44
+    "n": 10,
+    "win_rate": 20.0,
+    "avg_r": -0.632,
+    "total_r": -6.32,
+    "profit_factor": 0.34
    },
    "squeeze_expansion": {
-    "n": 7,
-    "win_rate": 71.4,
-    "avg_r": 0.206,
-    "total_r": 1.45,
-    "profit_factor": 1.64
+    "n": 11,
+    "win_rate": 45.5,
+    "avg_r": -0.287,
+    "total_r": -3.16,
+    "profit_factor": 0.54
    }
   },
   "by_symbol": {
    "DOGEUSDT": {
-    "n": 2,
-    "win_rate": 50.0,
-    "avg_r": -0.253,
-    "total_r": -0.51,
-    "profit_factor": 0.6
+    "n": 3,
+    "win_rate": 33.3,
+    "avg_r": -0.554,
+    "total_r": -1.66,
+    "profit_factor": 0.32
    },
    "ETHUSDT": {
-    "n": 2,
-    "win_rate": 50.0,
-    "avg_r": -0.434,
-    "total_r": -0.87,
-    "profit_factor": 0.24
+    "n": 3,
+    "win_rate": 33.3,
+    "avg_r": -0.667,
+    "total_r": -2.0,
+    "profit_factor": 0.12
    },
    "HBARUSDT": {
-    "n": 3,
-    "win_rate": 100.0,
-    "avg_r": 1.19,
-    "total_r": 3.57,
-    "profit_factor": 999.0
+    "n": 4,
+    "win_rate": 75.0,
+    "avg_r": 0.603,
+    "total_r": 2.41,
+    "profit_factor": 3.08
    },
    "INJUSDT": {
     "n": 1,
@@ -926,11 +932,25 @@
     "total_r": -1.86,
     "profit_factor": 0.17
    },
-   "XRPUSDT": {
-    "n": 2,
+   "SOLUSDT": {
+    "n": 1,
     "win_rate": 0.0,
-    "avg_r": -1.216,
-    "total_r": -2.43,
+    "avg_r": -1.134,
+    "total_r": -1.13,
+    "profit_factor": 0.0
+   },
+   "TRBUSDT": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.148,
+    "total_r": -1.15,
+    "profit_factor": 0.0
+   },
+   "XRPUSDT": {
+    "n": 3,
+    "win_rate": 0.0,
+    "avg_r": -1.199,
+    "total_r": -3.6,
     "profit_factor": 0.0
    }
   }
