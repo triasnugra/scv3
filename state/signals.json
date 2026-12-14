@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:17:51.481022+00:00",
+ "updated": "2026-12-14T02:04:31.591138+00:00",
  "mode": "live",
  "signals": [
   {
@@ -815,6 +815,43 @@
    "bars": 6,
    "closed_at": "2026-12-13T00:45:00+00:00",
    "created_at": "2026-12-12T23:41:48.956730+00:00"
+  },
+  {
+   "id": "BTCUSDT-breakout_retest-short-202612140145",
+   "symbol": "BTCUSDT",
+   "setup": "breakout_retest",
+   "side": "short",
+   "level_name": "Breakdown H1 (retest)",
+   "ts": "2026-12-14T01:45:00+00:00",
+   "bar_close": "2026-12-14T02:00:00+00:00",
+   "entry": 47160.76,
+   "sl": 47599.8749464189,
+   "tp1": 46065.13999999999,
+   "tp2": 45649.23,
+   "rr1": 2.5,
+   "rr2": 3.44,
+   "tp1_basis": "Measured move",
+   "tp2_basis": "PWL",
+   "sl_pct": 0.931,
+   "atr": 192.47473209454245,
+   "score": 84,
+   "reasons": [
+    "+10 searah bias H4",
+    "+8 candle trigger kuat",
+    "+8 EMA20/50 searah",
+    "+8 RR TP2 3.4"
+   ],
+   "size": {
+    "qty": 0.0227731,
+    "notional_usd": 1074.0,
+    "leverage_x": 1.07,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-14T02:04:31.591138+00:00"
   }
  ],
  "stats": {
