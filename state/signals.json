@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:04:31.591138+00:00",
+ "updated": "2026-12-14T17:17:08.556812+00:00",
  "mode": "live",
  "signals": [
   {
@@ -847,22 +847,22 @@
     "leverage_x": 1.07,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1718,
+   "bars": 2,
+   "closed_at": "2026-12-14T02:30:00+00:00",
    "created_at": "2026-12-14T02:04:31.591138+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 22,
-   "win_rate": 36.4,
-   "avg_r": -0.419,
-   "total_r": -9.21,
-   "profit_factor": 0.44
+   "n": 23,
+   "win_rate": 34.8,
+   "avg_r": -0.452,
+   "total_r": -10.39,
+   "profit_factor": 0.41
   },
-  "max_drawdown_r": 11.02,
+  "max_drawdown_r": 12.19,
   "equity_r": [
    -1.205,
    -0.439,
@@ -885,24 +885,25 @@
    -5.784,
    -6.918,
    -8.05,
-   -9.215
+   -9.215,
+   -10.386
   ],
   "by_side": {
    "short": {
-    "n": 22,
-    "win_rate": 36.4,
-    "avg_r": -0.419,
-    "total_r": -9.21,
-    "profit_factor": 0.44
+    "n": 23,
+    "win_rate": 34.8,
+    "avg_r": -0.452,
+    "total_r": -10.39,
+    "profit_factor": 0.41
    }
   },
   "by_setup": {
    "breakout_retest": {
-    "n": 1,
-    "win_rate": 100.0,
-    "avg_r": 0.261,
-    "total_r": 0.26,
-    "profit_factor": 999.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": -0.456,
+    "total_r": -0.91,
+    "profit_factor": 0.22
    },
    "level_sweep": {
     "n": 10,
@@ -920,6 +921,13 @@
    }
   },
   "by_symbol": {
+   "BTCUSDT": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.172,
+    "total_r": -1.17,
+    "profit_factor": 0.0
+   },
    "DOGEUSDT": {
     "n": 3,
     "win_rate": 33.3,
