@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:29:54.142264+00:00",
+ "updated": "2026-12-18T20:43:43.852193+00:00",
  "mode": "live",
  "signals": [
   {
@@ -883,10 +883,10 @@
     "leverage_x": 1.13,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1807,
+   "bars": 1,
+   "closed_at": "2026-12-18T16:30:00+00:00",
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   },
   {
@@ -922,7 +922,7 @@
    },
    "status": "OPEN",
    "r": null,
-   "bars": 0,
+   "bars": 18,
    "closed_at": null,
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   },
@@ -958,10 +958,10 @@
     "leverage_x": 0.86,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1383,
+   "bars": 2,
+   "closed_at": "2026-12-18T16:45:00+00:00",
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   },
   {
@@ -997,20 +997,20 @@
    },
    "status": "OPEN",
    "r": null,
-   "bars": 0,
+   "bars": 18,
    "closed_at": null,
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 23,
-   "win_rate": 34.8,
-   "avg_r": -0.452,
-   "total_r": -10.39,
-   "profit_factor": 0.41
+   "n": 25,
+   "win_rate": 32.0,
+   "avg_r": -0.508,
+   "total_r": -12.71,
+   "profit_factor": 0.36
   },
-  "max_drawdown_r": 12.19,
+  "max_drawdown_r": 14.51,
   "equity_r": [
    -1.205,
    -0.439,
@@ -1034,15 +1034,17 @@
    -6.918,
    -8.05,
    -9.215,
-   -10.386
+   -10.386,
+   -11.567,
+   -12.705
   ],
   "by_side": {
    "short": {
-    "n": 23,
-    "win_rate": 34.8,
-    "avg_r": -0.452,
-    "total_r": -10.39,
-    "profit_factor": 0.41
+    "n": 25,
+    "win_rate": 32.0,
+    "avg_r": -0.508,
+    "total_r": -12.71,
+    "profit_factor": 0.36
    }
   },
   "by_setup": {
@@ -1054,11 +1056,11 @@
     "profit_factor": 0.22
    },
    "level_sweep": {
-    "n": 10,
-    "win_rate": 20.0,
-    "avg_r": -0.632,
-    "total_r": -6.32,
-    "profit_factor": 0.34
+    "n": 12,
+    "win_rate": 16.7,
+    "avg_r": -0.72,
+    "total_r": -8.63,
+    "profit_factor": 0.27
    },
    "squeeze_expansion": {
     "n": 11,
@@ -1084,11 +1086,11 @@
     "profit_factor": 0.32
    },
    "ETHUSDT": {
-    "n": 3,
-    "win_rate": 33.3,
-    "avg_r": -0.667,
-    "total_r": -2.0,
-    "profit_factor": 0.12
+    "n": 4,
+    "win_rate": 25.0,
+    "avg_r": -0.795,
+    "total_r": -3.18,
+    "profit_factor": 0.08
    },
    "HBARUSDT": {
     "n": 4,
@@ -1105,11 +1107,11 @@
     "profit_factor": 999.0
    },
    "LINKUSDT": {
-    "n": 1,
-    "win_rate": 100.0,
-    "avg_r": 1.598,
-    "total_r": 1.6,
-    "profit_factor": 999.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": 0.23,
+    "total_r": 0.46,
+    "profit_factor": 1.4
    },
    "LTCUSDT": {
     "n": 2,
