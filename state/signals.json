@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:42:27.437278+00:00",
+ "updated": "2026-12-18T16:29:54.142264+00:00",
  "mode": "live",
  "signals": [
   {
@@ -852,6 +852,154 @@
    "bars": 2,
    "closed_at": "2026-12-14T02:30:00+00:00",
    "created_at": "2026-12-14T02:04:31.591138+00:00"
+  },
+  {
+   "id": "ETHUSDT-level_sweep-short-202612181600",
+   "symbol": "ETHUSDT",
+   "setup": "level_sweep",
+   "side": "short",
+   "level_name": "Monday High",
+   "ts": "2026-12-18T16:00:00+00:00",
+   "bar_close": "2026-12-18T16:15:00+00:00",
+   "entry": 1488.3,
+   "sl": 1501.479752015898,
+   "tp1": 1475.120247984102,
+   "tp2": 1461.940495968204,
+   "rr1": 1.0,
+   "rr2": 2.0,
+   "tp1_basis": "1R",
+   "tp2_basis": "2.0R",
+   "sl_pct": 0.886,
+   "atr": 12.39876007948991,
+   "score": 73,
+   "reasons": [
+    "+5 searah bias BTC",
+    "+10 volume sweep 2.1x",
+    "+8 RSI ekstrem 72"
+   ],
+   "size": {
+    "qty": 0.75874,
+    "notional_usd": 1129.23,
+    "leverage_x": 1.13,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-18T16:29:54.142264+00:00"
+  },
+  {
+   "id": "XRPUSDT-level_sweep-long-202612181545",
+   "symbol": "XRPUSDT",
+   "setup": "level_sweep",
+   "side": "long",
+   "level_name": "PWL",
+   "ts": "2026-12-18T15:45:00+00:00",
+   "bar_close": "2026-12-18T16:00:00+00:00",
+   "entry": 0.7667,
+   "sl": 0.7569824491439058,
+   "tp1": 0.7923,
+   "tp2": 0.7971587754280471,
+   "rr1": 2.63,
+   "rr2": 3.13,
+   "tp1_basis": "Range High",
+   "tp2_basis": "3.1R",
+   "sl_pct": 1.267,
+   "atr": 0.004587754280471189,
+   "score": 66,
+   "reasons": [
+    "-10 melawan bias BTC",
+    "+10 volume sweep 1.5x",
+    "+8 candle trigger kuat",
+    "+8 RR TP2 3.1"
+   ],
+   "size": {
+    "qty": 1029.07,
+    "notional_usd": 788.98,
+    "leverage_x": 0.79,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-18T16:29:54.142264+00:00"
+  },
+  {
+   "id": "LINKUSDT-level_sweep-short-202612181600",
+   "symbol": "LINKUSDT",
+   "setup": "level_sweep",
+   "side": "short",
+   "level_name": "PWH",
+   "ts": "2026-12-18T16:00:00+00:00",
+   "bar_close": "2026-12-18T16:15:00+00:00",
+   "entry": 7.709,
+   "sl": 7.798165263232357,
+   "tp1": 7.5135000000000005,
+   "tp2": 7.468917368383822,
+   "rr1": 2.19,
+   "rr2": 2.69,
+   "tp1_basis": "Tengah range",
+   "tp2_basis": "2.7R",
+   "sl_pct": 1.157,
+   "atr": 0.05582631616178251,
+   "score": 64,
+   "reasons": [
+    "-15 melawan bias H4",
+    "+5 searah bias BTC",
+    "+10 volume sweep 1.7x",
+    "+8 candle trigger kuat",
+    "+6 level = tepi range H1"
+   ],
+   "size": {
+    "qty": 112.151,
+    "notional_usd": 864.57,
+    "leverage_x": 0.86,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-18T16:29:54.142264+00:00"
+  },
+  {
+   "id": "BTCUSDT-level_sweep-long-202612181545",
+   "symbol": "BTCUSDT",
+   "setup": "level_sweep",
+   "side": "long",
+   "level_name": "Monday Low",
+   "ts": "2026-12-18T15:45:00+00:00",
+   "bar_close": "2026-12-18T16:00:00+00:00",
+   "entry": 45370.62,
+   "sl": 44711.586517508935,
+   "tp1": 46493.32,
+   "tp2": 48031.87,
+   "rr1": 1.7,
+   "rr2": 4.04,
+   "tp1_basis": "Range High",
+   "tp2_basis": "Monday High",
+   "sl_pct": 1.453,
+   "atr": 334.0674124553312,
+   "score": 61,
+   "reasons": [
+    "-15 melawan bias H4",
+    "+10 volume sweep 1.7x",
+    "+8 candle trigger kuat",
+    "+8 RR TP2 4.0"
+   ],
+   "size": {
+    "qty": 0.0151737,
+    "notional_usd": 688.44,
+    "leverage_x": 0.69,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-18T16:29:54.142264+00:00"
   }
  ],
  "stats": {
