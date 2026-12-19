@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:00:16.589206+00:00",
+ "updated": "2026-12-19T08:57:40.738107+00:00",
  "mode": "live",
  "signals": [
   {
@@ -920,10 +920,10 @@
     "leverage_x": 0.79,
     "risk_usd": 10.0
    },
-   "status": "TP1",
-   "r": null,
-   "bars": 44,
-   "closed_at": null,
+   "status": "TIMEOUT",
+   "r": 2.4979,
+   "bars": 48,
+   "closed_at": "2026-12-19T04:00:00+00:00",
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   },
   {
@@ -995,20 +995,20 @@
     "leverage_x": 0.69,
     "risk_usd": 10.0
    },
-   "status": "TP1",
-   "r": null,
-   "bars": 44,
-   "closed_at": null,
+   "status": "TIMEOUT",
+   "r": 1.9284,
+   "bars": 48,
+   "closed_at": "2026-12-19T04:00:00+00:00",
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 25,
-   "win_rate": 32.0,
-   "avg_r": -0.508,
-   "total_r": -12.71,
-   "profit_factor": 0.36
+   "n": 27,
+   "win_rate": 37.0,
+   "avg_r": -0.307,
+   "total_r": -8.28,
+   "profit_factor": 0.58
   },
   "max_drawdown_r": 14.51,
   "equity_r": [
@@ -1036,9 +1036,18 @@
    -9.215,
    -10.386,
    -11.567,
-   -12.705
+   -12.705,
+   -10.207,
+   -8.279
   ],
   "by_side": {
+   "long": {
+    "n": 2,
+    "win_rate": 100.0,
+    "avg_r": 2.213,
+    "total_r": 4.43,
+    "profit_factor": 999.0
+   },
    "short": {
     "n": 25,
     "win_rate": 32.0,
@@ -1056,11 +1065,11 @@
     "profit_factor": 0.22
    },
    "level_sweep": {
-    "n": 12,
-    "win_rate": 16.7,
-    "avg_r": -0.72,
-    "total_r": -8.63,
-    "profit_factor": 0.27
+    "n": 14,
+    "win_rate": 28.6,
+    "avg_r": -0.301,
+    "total_r": -4.21,
+    "profit_factor": 0.65
    },
    "squeeze_expansion": {
     "n": 11,
@@ -1072,11 +1081,11 @@
   },
   "by_symbol": {
    "BTCUSDT": {
-    "n": 1,
-    "win_rate": 0.0,
-    "avg_r": -1.172,
-    "total_r": -1.17,
-    "profit_factor": 0.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": 0.378,
+    "total_r": 0.76,
+    "profit_factor": 1.65
    },
    "DOGEUSDT": {
     "n": 3,
@@ -1142,11 +1151,11 @@
     "profit_factor": 0.0
    },
    "XRPUSDT": {
-    "n": 3,
-    "win_rate": 0.0,
-    "avg_r": -1.199,
-    "total_r": -3.6,
-    "profit_factor": 0.0
+    "n": 4,
+    "win_rate": 25.0,
+    "avg_r": -0.275,
+    "total_r": -1.1,
+    "profit_factor": 0.69
    }
   }
  }
