@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:54:52.243430+00:00",
+ "updated": "2026-12-19T03:00:16.589206+00:00",
  "mode": "live",
  "signals": [
   {
@@ -920,9 +920,9 @@
     "leverage_x": 0.79,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
+   "status": "TP1",
    "r": null,
-   "bars": 31,
+   "bars": 44,
    "closed_at": null,
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   },
@@ -995,9 +995,9 @@
     "leverage_x": 0.69,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
+   "status": "TP1",
    "r": null,
-   "bars": 31,
+   "bars": 44,
    "closed_at": null,
    "created_at": "2026-12-18T16:29:54.142264+00:00"
   }
