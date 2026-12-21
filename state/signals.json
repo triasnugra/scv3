@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:46:03.171764+00:00",
+ "updated": "2026-12-21T08:03:40.483089+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1032,20 +1032,20 @@
     "leverage_x": 1.86,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.2973,
+   "bars": 3,
+   "closed_at": "2026-12-21T02:15:00+00:00",
    "created_at": "2026-12-21T01:46:03.171764+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 27,
-   "win_rate": 37.0,
-   "avg_r": -0.307,
-   "total_r": -8.28,
-   "profit_factor": 0.58
+   "n": 28,
+   "win_rate": 35.7,
+   "avg_r": -0.342,
+   "total_r": -9.58,
+   "profit_factor": 0.55
   },
   "max_drawdown_r": 14.51,
   "equity_r": [
@@ -1075,15 +1075,16 @@
    -11.567,
    -12.705,
    -10.207,
-   -8.279
+   -8.279,
+   -9.576
   ],
   "by_side": {
    "long": {
-    "n": 2,
-    "win_rate": 100.0,
-    "avg_r": 2.213,
-    "total_r": 4.43,
-    "profit_factor": 999.0
+    "n": 3,
+    "win_rate": 66.7,
+    "avg_r": 1.043,
+    "total_r": 3.13,
+    "profit_factor": 3.41
    },
    "short": {
     "n": 25,
@@ -1102,11 +1103,11 @@
     "profit_factor": 0.22
    },
    "level_sweep": {
-    "n": 14,
-    "win_rate": 28.6,
-    "avg_r": -0.301,
-    "total_r": -4.21,
-    "profit_factor": 0.65
+    "n": 15,
+    "win_rate": 26.7,
+    "avg_r": -0.367,
+    "total_r": -5.51,
+    "profit_factor": 0.58
    },
    "squeeze_expansion": {
     "n": 11,
@@ -1132,11 +1133,11 @@
     "profit_factor": 0.32
    },
    "ETHUSDT": {
-    "n": 4,
-    "win_rate": 25.0,
-    "avg_r": -0.795,
-    "total_r": -3.18,
-    "profit_factor": 0.08
+    "n": 5,
+    "win_rate": 20.0,
+    "avg_r": -0.896,
+    "total_r": -4.48,
+    "profit_factor": 0.06
    },
    "HBARUSDT": {
     "n": 4,
