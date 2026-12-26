@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:05:47.771194+00:00",
+ "updated": "2026-12-26T22:45:51.592377+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1256,20 +1256,20 @@
     "leverage_x": 1.78,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.2853,
+   "bars": 2,
+   "closed_at": "2026-12-26T19:15:00+00:00",
    "created_at": "2026-12-26T19:05:47.771194+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 33,
-   "win_rate": 39.4,
-   "avg_r": -0.342,
-   "total_r": -11.27,
-   "profit_factor": 0.53
+   "n": 34,
+   "win_rate": 38.2,
+   "avg_r": -0.369,
+   "total_r": -12.56,
+   "profit_factor": 0.5
   },
   "max_drawdown_r": 14.51,
   "equity_r": [
@@ -1305,15 +1305,16 @@
    -10.512,
    -10.325,
    -11.571,
-   -11.27
+   -11.27,
+   -12.555
   ],
   "by_side": {
    "long": {
-    "n": 8,
-    "win_rate": 62.5,
-    "avg_r": 0.179,
-    "total_r": 1.44,
-    "profit_factor": 1.38
+    "n": 9,
+    "win_rate": 55.6,
+    "avg_r": 0.017,
+    "total_r": 0.15,
+    "profit_factor": 1.03
    },
    "short": {
     "n": 25,
@@ -1339,11 +1340,11 @@
     "profit_factor": 0.6
    },
    "squeeze_expansion": {
-    "n": 15,
-    "win_rate": 46.7,
-    "avg_r": -0.344,
-    "total_r": -5.15,
-    "profit_factor": 0.45
+    "n": 16,
+    "win_rate": 43.8,
+    "avg_r": -0.402,
+    "total_r": -6.44,
+    "profit_factor": 0.4
    }
   },
   "by_symbol": {
@@ -1383,11 +1384,11 @@
     "profit_factor": 999.0
    },
    "LINKUSDT": {
-    "n": 3,
-    "win_rate": 66.7,
-    "avg_r": 0.216,
-    "total_r": 0.65,
-    "profit_factor": 1.57
+    "n": 4,
+    "win_rate": 50.0,
+    "avg_r": -0.16,
+    "total_r": -0.64,
+    "profit_factor": 0.74
    },
    "LTCUSDT": {
     "n": 3,
