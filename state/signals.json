@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:38:40.572052+00:00",
+ "updated": "2026-12-26T01:44:53.697699+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1070,10 +1070,10 @@
     "leverage_x": 1.8,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "BE",
+   "r": 0.3442,
+   "bars": 6,
+   "closed_at": "2026-12-25T23:00:00+00:00",
    "created_at": "2026-12-25T21:38:40.572052+00:00"
   },
   {
@@ -1108,9 +1108,9 @@
     "leverage_x": 1.57,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
+   "status": "TP1",
    "r": null,
-   "bars": 0,
+   "bars": 16,
    "closed_at": null,
    "created_at": "2026-12-25T21:38:40.572052+00:00"
   },
@@ -1148,7 +1148,7 @@
    },
    "status": "OPEN",
    "r": null,
-   "bars": 0,
+   "bars": 16,
    "closed_at": null,
    "created_at": "2026-12-25T21:38:40.572052+00:00"
   },
@@ -1185,7 +1185,7 @@
    },
    "status": "OPEN",
    "r": null,
-   "bars": 0,
+   "bars": 16,
    "closed_at": null,
    "created_at": "2026-12-25T21:38:40.572052+00:00"
   },
@@ -1220,20 +1220,20 @@
     "leverage_x": 1.25,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
+   "status": "TP1",
    "r": null,
-   "bars": 0,
+   "bars": 16,
    "closed_at": null,
    "created_at": "2026-12-25T21:38:40.572052+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 28,
-   "win_rate": 35.7,
-   "avg_r": -0.342,
-   "total_r": -9.58,
-   "profit_factor": 0.55
+   "n": 29,
+   "win_rate": 37.9,
+   "avg_r": -0.318,
+   "total_r": -9.23,
+   "profit_factor": 0.56
   },
   "max_drawdown_r": 14.51,
   "equity_r": [
@@ -1264,15 +1264,16 @@
    -12.705,
    -10.207,
    -8.279,
-   -9.576
+   -9.576,
+   -9.232
   ],
   "by_side": {
    "long": {
-    "n": 3,
-    "win_rate": 66.7,
-    "avg_r": 1.043,
-    "total_r": 3.13,
-    "profit_factor": 3.41
+    "n": 4,
+    "win_rate": 75.0,
+    "avg_r": 0.868,
+    "total_r": 3.47,
+    "profit_factor": 3.68
    },
    "short": {
     "n": 25,
@@ -1298,11 +1299,11 @@
     "profit_factor": 0.58
    },
    "squeeze_expansion": {
-    "n": 11,
-    "win_rate": 45.5,
-    "avg_r": -0.287,
-    "total_r": -3.16,
-    "profit_factor": 0.54
+    "n": 12,
+    "win_rate": 50.0,
+    "avg_r": -0.235,
+    "total_r": -2.82,
+    "profit_factor": 0.59
    }
   },
   "by_symbol": {
@@ -1363,11 +1364,11 @@
     "profit_factor": 0.17
    },
    "SOLUSDT": {
-    "n": 1,
-    "win_rate": 0.0,
-    "avg_r": -1.134,
-    "total_r": -1.13,
-    "profit_factor": 0.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": -0.395,
+    "total_r": -0.79,
+    "profit_factor": 0.3
    },
    "TRBUSDT": {
     "n": 1,
