@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:33:25.263466+00:00",
+ "updated": "2026-12-26T19:05:47.771194+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1225,6 +1225,42 @@
    "bars": 26,
    "closed_at": "2026-12-26T04:00:00+00:00",
    "created_at": "2026-12-25T21:38:40.572052+00:00"
+  },
+  {
+   "id": "LINKUSDT-squeeze_expansion-long-202612261830",
+   "symbol": "LINKUSDT",
+   "setup": "squeeze_expansion",
+   "side": "long",
+   "level_name": "BB Upper",
+   "ts": "2026-12-26T18:30:00+00:00",
+   "bar_close": "2026-12-26T18:45:00+00:00",
+   "entry": 7.864,
+   "sl": 7.819890177495622,
+   "tp1": 7.908109822504378,
+   "tp2": 7.952219645008756,
+   "rr1": 1.0,
+   "rr2": 2.0,
+   "tp1_basis": "1R",
+   "tp2_basis": "2.0R",
+   "sl_pct": 0.561,
+   "atr": 0.023049112521886257,
+   "score": 68,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+8 candle trigger kuat"
+   ],
+   "size": {
+    "qty": 226.707,
+    "notional_usd": 1782.82,
+    "leverage_x": 1.78,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-26T19:05:47.771194+00:00"
   }
  ],
  "stats": {
