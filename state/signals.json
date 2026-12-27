@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:44:09.665538+00:00",
+ "updated": "2026-12-27T15:40:21.538880+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1330,10 +1330,10 @@
     "leverage_x": 1.56,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.2501,
+   "bars": 21,
+   "closed_at": "2026-12-27T13:45:00+00:00",
    "created_at": "2026-12-27T08:44:09.665538+00:00"
   },
   {
@@ -1367,10 +1367,10 @@
     "leverage_x": 1.01,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.1619,
+   "bars": 21,
+   "closed_at": "2026-12-27T13:45:00+00:00",
    "created_at": "2026-12-27T08:44:09.665538+00:00"
   },
   {
@@ -1403,22 +1403,59 @@
     "leverage_x": 1.08,
     "risk_usd": 10.0
    },
+   "status": "LOSS",
+   "r": -1.1726,
+   "bars": 7,
+   "closed_at": "2026-12-27T10:15:00+00:00",
+   "created_at": "2026-12-27T08:44:09.665538+00:00"
+  },
+  {
+   "id": "HBARUSDT-squeeze_expansion-long-202612271515",
+   "symbol": "HBARUSDT",
+   "setup": "squeeze_expansion",
+   "side": "long",
+   "level_name": "BB Upper",
+   "ts": "2026-12-27T15:15:00+00:00",
+   "bar_close": "2026-12-27T15:30:00+00:00",
+   "entry": 0.04743,
+   "sl": 0.0469327710824438,
+   "tp1": 0.0479272289175562,
+   "tp2": 0.04918,
+   "rr1": 1.0,
+   "rr2": 3.52,
+   "tp1_basis": "1R",
+   "tp2_basis": "PWH",
+   "sl_pct": 1.048,
+   "atr": 0.00024364458778100844,
+   "score": 76,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+8 candle trigger kuat",
+    "+8 RR TP2 3.5"
+   ],
+   "size": {
+    "qty": 20111.5,
+    "notional_usd": 953.89,
+    "leverage_x": 0.95,
+    "risk_usd": 10.0
+   },
    "status": "OPEN",
    "r": null,
    "bars": 0,
    "closed_at": null,
-   "created_at": "2026-12-27T08:44:09.665538+00:00"
+   "created_at": "2026-12-27T15:40:21.538880+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 35,
-   "win_rate": 37.1,
-   "avg_r": -0.396,
-   "total_r": -13.85,
-   "profit_factor": 0.47
+   "n": 38,
+   "win_rate": 34.2,
+   "avg_r": -0.459,
+   "total_r": -17.44,
+   "profit_factor": 0.42
   },
-  "max_drawdown_r": 15.66,
+  "max_drawdown_r": 19.24,
   "equity_r": [
    -1.205,
    -0.439,
@@ -1454,15 +1491,18 @@
    -11.571,
    -11.27,
    -12.555,
-   -13.854
+   -13.854,
+   -15.027,
+   -16.277,
+   -17.439
   ],
   "by_side": {
    "long": {
-    "n": 10,
-    "win_rate": 50.0,
-    "avg_r": -0.115,
-    "total_r": -1.15,
-    "profit_factor": 0.82
+    "n": 13,
+    "win_rate": 38.5,
+    "avg_r": -0.364,
+    "total_r": -4.73,
+    "profit_factor": 0.53
    },
    "short": {
     "n": 25,
@@ -1488,11 +1528,11 @@
     "profit_factor": 0.55
    },
    "squeeze_expansion": {
-    "n": 16,
-    "win_rate": 43.8,
-    "avg_r": -0.402,
-    "total_r": -6.44,
-    "profit_factor": 0.4
+    "n": 19,
+    "win_rate": 36.8,
+    "avg_r": -0.528,
+    "total_r": -10.02,
+    "profit_factor": 0.3
    }
   },
   "by_symbol": {
@@ -1504,11 +1544,11 @@
     "profit_factor": 0.8
    },
    "DOGEUSDT": {
-    "n": 4,
-    "win_rate": 25.0,
-    "avg_r": -0.74,
-    "total_r": -2.96,
-    "profit_factor": 0.21
+    "n": 5,
+    "win_rate": 20.0,
+    "avg_r": -0.827,
+    "total_r": -4.13,
+    "profit_factor": 0.16
    },
    "ETHUSDT": {
     "n": 5,
@@ -1532,11 +1572,11 @@
     "profit_factor": 999.0
    },
    "LINKUSDT": {
-    "n": 4,
-    "win_rate": 50.0,
-    "avg_r": -0.16,
-    "total_r": -0.64,
-    "profit_factor": 0.74
+    "n": 5,
+    "win_rate": 40.0,
+    "avg_r": -0.36,
+    "total_r": -1.8,
+    "profit_factor": 0.5
    },
    "LTCUSDT": {
     "n": 3,
@@ -1567,11 +1607,11 @@
     "profit_factor": 0.0
    },
    "XRPUSDT": {
-    "n": 4,
-    "win_rate": 25.0,
-    "avg_r": -0.275,
-    "total_r": -1.1,
-    "profit_factor": 0.69
+    "n": 5,
+    "win_rate": 20.0,
+    "avg_r": -0.47,
+    "total_r": -2.35,
+    "profit_factor": 0.52
    }
   }
  }
