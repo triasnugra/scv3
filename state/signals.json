@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:06:37.963616+00:00",
+ "updated": "2026-12-27T08:44:09.665538+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1293,22 +1293,132 @@
     "leverage_x": 1.87,
     "risk_usd": 10.0
    },
+   "status": "LOSS",
+   "r": -1.299,
+   "bars": 3,
+   "closed_at": "2026-12-27T02:15:00+00:00",
+   "created_at": "2026-12-27T02:06:37.963616+00:00"
+  },
+  {
+   "id": "XRPUSDT-squeeze_expansion-long-202612270815",
+   "symbol": "XRPUSDT",
+   "setup": "squeeze_expansion",
+   "side": "long",
+   "level_name": "BB Upper",
+   "ts": "2026-12-27T08:15:00+00:00",
+   "bar_close": "2026-12-27T08:30:00+00:00",
+   "entry": 0.8088,
+   "sl": 0.8036263465421809,
+   "tp1": 0.8215,
+   "tp2": 0.8240868267289095,
+   "rr1": 2.45,
+   "rr2": 2.95,
+   "tp1_basis": "PDH",
+   "tp2_basis": "3.0R",
+   "sl_pct": 0.64,
+   "atr": 0.0023182672890956525,
+   "score": 78,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+10 volume ekspansi 2.2x",
+    "+8 candle trigger kuat"
+   ],
+   "size": {
+    "qty": 1932.87,
+    "notional_usd": 1563.31,
+    "leverage_x": 1.56,
+    "risk_usd": 10.0
+   },
    "status": "OPEN",
    "r": null,
    "bars": 0,
    "closed_at": null,
-   "created_at": "2026-12-27T02:06:37.963616+00:00"
+   "created_at": "2026-12-27T08:44:09.665538+00:00"
+  },
+  {
+   "id": "LINKUSDT-squeeze_expansion-long-202612270815",
+   "symbol": "LINKUSDT",
+   "setup": "squeeze_expansion",
+   "side": "long",
+   "level_name": "BB Upper",
+   "ts": "2026-12-27T08:15:00+00:00",
+   "bar_close": "2026-12-27T08:30:00+00:00",
+   "entry": 7.875,
+   "sl": 7.797164797202569,
+   "tp1": 7.995,
+   "tp2": 8.088,
+   "rr1": 1.54,
+   "rr2": 2.74,
+   "tp1_basis": "Range High",
+   "tp2_basis": "PWH",
+   "sl_pct": 0.988,
+   "atr": 0.021676013987155057,
+   "score": 78,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+10 volume ekspansi 2.9x",
+    "+8 candle trigger kuat"
+   ],
+   "size": {
+    "qty": 128.477,
+    "notional_usd": 1011.75,
+    "leverage_x": 1.01,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-27T08:44:09.665538+00:00"
+  },
+  {
+   "id": "DOGEUSDT-squeeze_expansion-long-202612270815",
+   "symbol": "DOGEUSDT",
+   "setup": "squeeze_expansion",
+   "side": "long",
+   "level_name": "BB Upper",
+   "ts": "2026-12-27T08:15:00+00:00",
+   "bar_close": "2026-12-27T08:30:00+00:00",
+   "entry": 0.04904,
+   "sl": 0.04858550349842536,
+   "tp1": 0.04949449650157464,
+   "tp2": 0.05042,
+   "rr1": 1.0,
+   "rr2": 3.04,
+   "tp1_basis": "1R",
+   "tp2_basis": "PDH",
+   "sl_pct": 0.927,
+   "atr": 0.00015498250787319276,
+   "score": 66,
+   "reasons": [
+    "+5 searah bias BTC",
+    "+8 candle trigger kuat",
+    "+8 RR TP2 3.0"
+   ],
+   "size": {
+    "qty": 22002.4,
+    "notional_usd": 1079.0,
+    "leverage_x": 1.08,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-27T08:44:09.665538+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 34,
-   "win_rate": 38.2,
-   "avg_r": -0.369,
-   "total_r": -12.56,
-   "profit_factor": 0.5
+   "n": 35,
+   "win_rate": 37.1,
+   "avg_r": -0.396,
+   "total_r": -13.85,
+   "profit_factor": 0.47
   },
-  "max_drawdown_r": 14.51,
+  "max_drawdown_r": 15.66,
   "equity_r": [
    -1.205,
    -0.439,
@@ -1343,15 +1453,16 @@
    -10.325,
    -11.571,
    -11.27,
-   -12.555
+   -12.555,
+   -13.854
   ],
   "by_side": {
    "long": {
-    "n": 9,
-    "win_rate": 55.6,
-    "avg_r": 0.017,
-    "total_r": 0.15,
-    "profit_factor": 1.03
+    "n": 10,
+    "win_rate": 50.0,
+    "avg_r": -0.115,
+    "total_r": -1.15,
+    "profit_factor": 0.82
    },
    "short": {
     "n": 25,
@@ -1370,11 +1481,11 @@
     "profit_factor": 0.22
    },
    "level_sweep": {
-    "n": 16,
-    "win_rate": 31.2,
-    "avg_r": -0.325,
-    "total_r": -5.2,
-    "profit_factor": 0.6
+    "n": 17,
+    "win_rate": 29.4,
+    "avg_r": -0.383,
+    "total_r": -6.5,
+    "profit_factor": 0.55
    },
    "squeeze_expansion": {
     "n": 16,
@@ -1393,11 +1504,11 @@
     "profit_factor": 0.8
    },
    "DOGEUSDT": {
-    "n": 3,
-    "win_rate": 33.3,
-    "avg_r": -0.554,
-    "total_r": -1.66,
-    "profit_factor": 0.32
+    "n": 4,
+    "win_rate": 25.0,
+    "avg_r": -0.74,
+    "total_r": -2.96,
+    "profit_factor": 0.21
    },
    "ETHUSDT": {
     "n": 5,
