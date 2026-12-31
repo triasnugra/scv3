@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:51:06.763875+00:00",
+ "updated": "2026-12-31T17:36:49.819966+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1554,20 +1554,20 @@
     "leverage_x": 0.91,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "WIN",
+   "r": 2.2255,
+   "bars": 29,
+   "closed_at": "2026-12-31T16:45:00+00:00",
    "created_at": "2026-12-31T09:51:06.763875+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 41,
-   "win_rate": 31.7,
-   "avg_r": -0.513,
-   "total_r": -21.03,
-   "profit_factor": 0.37
+   "n": 42,
+   "win_rate": 33.3,
+   "avg_r": -0.448,
+   "total_r": -18.81,
+   "profit_factor": 0.44
   },
   "max_drawdown_r": 22.84,
   "equity_r": [
@@ -1611,7 +1611,8 @@
    -17.439,
    -18.591,
    -19.829,
-   -21.034
+   -21.034,
+   -18.809
   ],
   "by_side": {
    "long": {
@@ -1622,11 +1623,11 @@
     "profit_factor": 0.39
    },
    "short": {
-    "n": 25,
-    "win_rate": 32.0,
-    "avg_r": -0.508,
-    "total_r": -12.71,
-    "profit_factor": 0.36
+    "n": 26,
+    "win_rate": 34.6,
+    "avg_r": -0.403,
+    "total_r": -10.48,
+    "profit_factor": 0.47
    }
   },
   "by_setup": {
@@ -1638,11 +1639,11 @@
     "profit_factor": 0.11
    },
    "level_sweep": {
-    "n": 18,
-    "win_rate": 27.8,
-    "avg_r": -0.43,
-    "total_r": -7.74,
-    "profit_factor": 0.51
+    "n": 19,
+    "win_rate": 31.6,
+    "avg_r": -0.29,
+    "total_r": -5.52,
+    "profit_factor": 0.65
    },
    "squeeze_expansion": {
     "n": 20,
@@ -1724,11 +1725,11 @@
     "profit_factor": 0.0
    },
    "XRPUSDT": {
-    "n": 5,
-    "win_rate": 20.0,
-    "avg_r": -0.47,
-    "total_r": -2.35,
-    "profit_factor": 0.52
+    "n": 6,
+    "win_rate": 33.3,
+    "avg_r": -0.02,
+    "total_r": -0.12,
+    "profit_factor": 0.97
    }
   }
  }
