@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:01:27.272832+00:00",
+ "updated": "2026-12-31T02:36:02.848101+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1445,6 +1445,83 @@
    "bars": 22,
    "closed_at": "2026-12-27T21:00:00+00:00",
    "created_at": "2026-12-27T15:40:21.538880+00:00"
+  },
+  {
+   "id": "SOLUSDT-breakout_retest-long-202612310200",
+   "symbol": "SOLUSDT",
+   "setup": "breakout_retest",
+   "side": "long",
+   "level_name": "Breakout H1 (retest)",
+   "ts": "2026-12-31T02:00:00+00:00",
+   "bar_close": "2026-12-31T02:15:00+00:00",
+   "entry": 61.19,
+   "sl": 60.71366536672338,
+   "tp1": 61.66633463327661,
+   "tp2": 62.69,
+   "rr1": 1.0,
+   "rr2": 3.15,
+   "tp1_basis": "1R",
+   "tp2_basis": "PWH",
+   "sl_pct": 0.778,
+   "atr": 0.431673166383068,
+   "score": 79,
+   "reasons": [
+    "+10 searah bias H4",
+    "+5 searah bias BTC",
+    "+8 candle trigger kuat",
+    "+8 EMA20/50 searah",
+    "+8 RR TP2 3.1",
+    "-10 volume sepi"
+   ],
+   "size": {
+    "qty": 20.9936,
+    "notional_usd": 1284.6,
+    "leverage_x": 1.28,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-31T02:36:02.848101+00:00"
+  },
+  {
+   "id": "LTCUSDT-level_sweep-long-202612310145",
+   "symbol": "LTCUSDT",
+   "setup": "level_sweep",
+   "side": "long",
+   "level_name": "PWL",
+   "ts": "2026-12-31T01:45:00+00:00",
+   "bar_close": "2026-12-31T02:00:00+00:00",
+   "entry": 41.12,
+   "sl": 40.84293550725886,
+   "tp1": 41.89,
+   "tp2": 42.028532246370574,
+   "rr1": 2.78,
+   "rr2": 3.28,
+   "tp1_basis": "Monday High",
+   "tp2_basis": "3.3R",
+   "sl_pct": 0.674,
+   "atr": 0.28532246370570696,
+   "score": 66,
+   "reasons": [
+    "-15 melawan bias H4",
+    "+5 searah bias BTC",
+    "+10 volume sweep 2.3x",
+    "+8 candle trigger kuat",
+    "+8 RR TP2 3.3"
+   ],
+   "size": {
+    "qty": 36.0927,
+    "notional_usd": 1484.13,
+    "leverage_x": 1.48,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2026-12-31T02:36:02.848101+00:00"
   }
  ],
  "stats": {
