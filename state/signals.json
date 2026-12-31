@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:36:02.848101+00:00",
+ "updated": "2026-12-31T09:51:06.763875+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1479,10 +1479,10 @@
     "leverage_x": 1.28,
     "risk_usd": 10.0
    },
-   "status": "OPEN",
-   "r": null,
-   "bars": 0,
-   "closed_at": null,
+   "status": "LOSS",
+   "r": -1.2055,
+   "bars": 25,
+   "closed_at": "2026-12-31T08:30:00+00:00",
    "created_at": "2026-12-31T02:36:02.848101+00:00"
   },
   {
@@ -1517,22 +1517,59 @@
     "leverage_x": 1.48,
     "risk_usd": 10.0
    },
+   "status": "LOSS",
+   "r": -1.2375,
+   "bars": 5,
+   "closed_at": "2026-12-31T03:15:00+00:00",
+   "created_at": "2026-12-31T02:36:02.848101+00:00"
+  },
+  {
+   "id": "XRPUSDT-level_sweep-short-202612310915",
+   "symbol": "XRPUSDT",
+   "setup": "level_sweep",
+   "side": "short",
+   "level_name": "PDH",
+   "ts": "2026-12-31T09:15:00+00:00",
+   "bar_close": "2026-12-31T09:30:00+00:00",
+   "entry": 0.7573,
+   "sl": 0.765646523081426,
+   "tp1": 0.7396,
+   "tp2": 0.735426738459287,
+   "rr1": 2.12,
+   "rr2": 2.62,
+   "tp1_basis": "PDL",
+   "tp2_basis": "2.6R",
+   "sl_pct": 1.102,
+   "atr": 0.0032326154071301667,
+   "score": 68,
+   "reasons": [
+    "+10 searah bias H4",
+    "-10 melawan bias BTC",
+    "+10 volume sweep 2.3x",
+    "+8 candle trigger kuat"
+   ],
+   "size": {
+    "qty": 1198.1,
+    "notional_usd": 907.32,
+    "leverage_x": 0.91,
+    "risk_usd": 10.0
+   },
    "status": "OPEN",
    "r": null,
    "bars": 0,
    "closed_at": null,
-   "created_at": "2026-12-31T02:36:02.848101+00:00"
+   "created_at": "2026-12-31T09:51:06.763875+00:00"
   }
  ],
  "stats": {
   "overall": {
-   "n": 39,
-   "win_rate": 33.3,
-   "avg_r": -0.477,
-   "total_r": -18.59,
-   "profit_factor": 0.4
+   "n": 41,
+   "win_rate": 31.7,
+   "avg_r": -0.513,
+   "total_r": -21.03,
+   "profit_factor": 0.37
   },
-  "max_drawdown_r": 20.39,
+  "max_drawdown_r": 22.84,
   "equity_r": [
    -1.205,
    -0.439,
@@ -1572,15 +1609,17 @@
    -15.027,
    -16.277,
    -17.439,
-   -18.591
+   -18.591,
+   -19.829,
+   -21.034
   ],
   "by_side": {
    "long": {
-    "n": 14,
-    "win_rate": 35.7,
-    "avg_r": -0.42,
-    "total_r": -5.89,
-    "profit_factor": 0.47
+    "n": 16,
+    "win_rate": 31.2,
+    "avg_r": -0.521,
+    "total_r": -8.33,
+    "profit_factor": 0.39
    },
    "short": {
     "n": 25,
@@ -1592,18 +1631,18 @@
   },
   "by_setup": {
    "breakout_retest": {
-    "n": 2,
-    "win_rate": 50.0,
-    "avg_r": -0.456,
-    "total_r": -0.91,
-    "profit_factor": 0.22
+    "n": 3,
+    "win_rate": 33.3,
+    "avg_r": -0.706,
+    "total_r": -2.12,
+    "profit_factor": 0.11
    },
    "level_sweep": {
-    "n": 17,
-    "win_rate": 29.4,
-    "avg_r": -0.383,
-    "total_r": -6.5,
-    "profit_factor": 0.55
+    "n": 18,
+    "win_rate": 27.8,
+    "avg_r": -0.43,
+    "total_r": -7.74,
+    "profit_factor": 0.51
    },
    "squeeze_expansion": {
     "n": 20,
@@ -1657,11 +1696,11 @@
     "profit_factor": 0.5
    },
    "LTCUSDT": {
-    "n": 3,
-    "win_rate": 33.3,
-    "avg_r": -0.71,
-    "total_r": -2.13,
-    "profit_factor": 0.12
+    "n": 4,
+    "win_rate": 25.0,
+    "avg_r": -0.842,
+    "total_r": -3.37,
+    "profit_factor": 0.08
    },
    "PEPEUSDT": {
     "n": 3,
@@ -1671,11 +1710,11 @@
     "profit_factor": 0.17
    },
    "SOLUSDT": {
-    "n": 2,
-    "win_rate": 50.0,
-    "avg_r": -0.395,
-    "total_r": -0.79,
-    "profit_factor": 0.3
+    "n": 3,
+    "win_rate": 33.3,
+    "avg_r": -0.665,
+    "total_r": -1.99,
+    "profit_factor": 0.15
    },
    "TRBUSDT": {
     "n": 2,
