@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:06:34.102074+00:00",
+ "updated": "2027-01-02T14:25:48.989021+00:00",
  "mode": "live",
  "signals": [
   {
@@ -1595,6 +1595,43 @@
    "bars": 48,
    "closed_at": "2027-01-01T10:15:00+00:00",
    "created_at": "2026-12-31T22:50:58.227475+00:00"
+  },
+  {
+   "id": "LTCUSDT-level_sweep-long-202701021330",
+   "symbol": "LTCUSDT",
+   "setup": "level_sweep",
+   "side": "long",
+   "level_name": "PDL",
+   "ts": "2027-01-02T13:30:00+00:00",
+   "bar_close": "2027-01-02T13:45:00+00:00",
+   "entry": 39.05,
+   "sl": 38.5250883846304,
+   "tp1": 39.574911615369594,
+   "tp2": 40.84,
+   "rr1": 1.0,
+   "rr2": 3.41,
+   "tp1_basis": "1R",
+   "tp2_basis": "PDH",
+   "sl_pct": 1.344,
+   "atr": 0.17455807684801788,
+   "score": 61,
+   "reasons": [
+    "-15 melawan bias H4",
+    "+10 volume sweep 2.3x",
+    "+8 candle trigger kuat",
+    "+8 RR TP2 3.4"
+   ],
+   "size": {
+    "qty": 19.0508,
+    "notional_usd": 743.93,
+    "leverage_x": 0.74,
+    "risk_usd": 10.0
+   },
+   "status": "OPEN",
+   "r": null,
+   "bars": 0,
+   "closed_at": null,
+   "created_at": "2027-01-02T14:25:48.989021+00:00"
   }
  ],
  "stats": {
